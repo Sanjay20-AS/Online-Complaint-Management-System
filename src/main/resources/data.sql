@@ -1,0 +1,1 @@
+-- Seed data intentionally minimal. Add MySQL seed rows after the first production schema migration.
